@@ -1,0 +1,52 @@
+{
+ "status_sections": {
+  "Summary": "Unagi 21.0.4 is Red, and the single biggest risk is the open blocker SPEC-5757 on that release. Across the program, there are 188 open issues, with 22 new and 13 resolved in the last 30 days, for a net increase of 9.",
+  "Risks & slips": "- Unagi 21.0.4 is Red with 1 open issue and 1 open blocker; the open key is SPEC-5757.\n- Vimba 22.0.0 is Green, but it still has 2 open issues: SPEC-5672 and SPEC-5673.\n- master is Green, but it still has 5 open issues: SPEC-5585, SPEC-5586, SPEC-5672, SPEC-5673, and SPEC-5688.\n- There are 29 open blockers and criticals in total.\n- Hygiene remains weak: 182 issues have no fix version, 120 have no component, 60 have no assignee, and 169 are stale.\n- SPEC-5625, SPEC-5700, SPEC-5701, SPEC-5705, SPEC-5713, SPEC-5734, SPEC-5740, SPEC-5741, SPEC-5747, SPEC-5758, SPEC-5764, SPEC-5774, and SPEC-5775 are open blockers with no assignee.\n- SPEC-4693, SPEC-4963, SPEC-5487, SPEC-5444, SPEC-5468, SPEC-5483, SPEC-5561, SPEC-5687, SPEC-5719, SPEC-5754, SPEC-5767, SPEC-5770, and SPEC-5727 are open blockers that are assigned but still escalated.\n- SPEC-5375 and SPEC-5753 are open criticals and both are escalated.",
+  "Asks / decisions needed": "- Confirm priority for SPEC-5757 so the Unagi 21.0.4 blocker can be driven to closure.\n- Assign owners to the open unassigned blockers: SPEC-5625, SPEC-5700, SPEC-5701, SPEC-5705, SPEC-5713, SPEC-5734, SPEC-5740, SPEC-5741, SPEC-5747, SPEC-5758, SPEC-5764, SPEC-5774, and SPEC-5775.\n- Decide whether SPEC-5672 and SPEC-5673 should block Vimba 22.0.0 and master, since they are open in both releases.\n- Review whether the current release scope for Unagi 21.0.4, Vimba 22.0.0, and master is still acceptable given the open blocker and critical count.",
+  "Next steps": "- Triage SPEC-5757 against the Unagi 21.0.4 release plan.\n- Work the open blockers and criticals listed above through the escalation queue.\n- Clean up issue hygiene for fix version, component, assignee, and stale status.\n- Recheck release status for Unagi 21.0.4, Vimba 22.0.0, and master after blocker triage."
+ },
+ "agenda_questions": {
+  "SPEC-5757": "For Ultimate Unagi v21.0.5, what target date should we set, and does it still block the release?",
+  "SPEC-4693": "For the Weston ini mix-ups, should we close this as stale or downgrade it after so long idle?",
+  "SPEC-4963": "Does the RCar GPU crash reproduce on the current release?",
+  "SPEC-5487": "Does the goldens fetch failure still reproduce on the current release?",
+  "SPEC-5444": "For the flutter over RDP work, what target date should we set, and does it still block the release?",
+  "SPEC-5468": "Does the quillback font build failure still reproduce on the current release?",
+  "SPEC-5483": "For the PI5 boot DTB issue, what target date should we set, and does it still block the release?",
+  "SPEC-5561": "Does the EGL config failure still reproduce on the current release?",
+  "SPEC-5625": "Who will own the flutter fetch error?",
+  "SPEC-5687": "For adding the user to the Jira write group, what target date should we set, and does it still block the release?"
+ },
+ "escalation_notes": {
+  "SPEC-5757": "Blocker open 28 days and idle 28 days; please give a fix date for the Ultimate Unagi v21.0.5 work.",
+  "SPEC-5625": "Blocker open 187 days and idle 187 days with no owner; who will own the quillback flutter fetch error?",
+  "SPEC-5700": "Blocker open 89 days and idle 89 days with no owner; who will own the Vibrant Vimba documentation task?",
+  "SPEC-5701": "Blocker open 89 days and idle 89 days with no owner; who will own the documentation typo cleanup?",
+  "SPEC-5705": "Blocker open 89 days and idle 89 days with no owner; who will own the branch-name documentation update?",
+  "SPEC-5713": "Blocker open 75 days and idle 75 days with no owner; who will own the kuksa-client rpm transaction test error?",
+  "SPEC-5734": "Blocker open 41 days and idle 37 days with no owner; who will own the meta shell UI work?",
+  "SPEC-5740": "Blocker open 35 days and idle 35 days with no owner; who will own the flutter-surround-view repository request?",
+  "SPEC-5741": "Blocker open 35 days and idle 35 days with no owner; who will own the Vibrant Vimba 22.0.1 preparation?",
+  "SPEC-5747": "Blocker open 33 days and idle 33 days with no owner; who will own the Unagi scarthgap update?",
+  "SPEC-5758": "Blocker open 28 days and idle 28 days with no owner; who will own the LiDAR demo build fixes?",
+  "SPEC-5764": "Blocker open 19 days and idle 19 days with no owner; who will own the QEMU documentation update?",
+  "SPEC-5774": "Blocker open 8 days and idle 8 days with no owner; who will own the container mount path change?",
+  "SPEC-5775": "Blocker open 7 days and idle 7 days with no owner; who will own the Wacky Walleye M1 preparation?",
+  "SPEC-4693": "Blocker open 1401 days and idle 1336 days; please close the Weston ini mix-ups as stale or downgrade it.",
+  "SPEC-4963": "Blocker open 1119 days and idle 420 days; please close the RCar GPU crash as stale or downgrade it.",
+  "SPEC-5487": "Blocker open 433 days and idle 419 days; please confirm whether the goldens fetch failure still reproduces on the current release.",
+  "SPEC-5444": "Blocker open 550 days and idle 293 days; please close or downgrade the agl-rdp flutter over rdp work as stale.",
+  "SPEC-5468": "Blocker open 509 days and idle 293 days; please close or downgrade the source-han-sans build issue as stale.",
+  "SPEC-5483": "Blocker open 440 days and idle 293 days; please close or downgrade the PI5 boot issue as stale.",
+  "SPEC-5561": "Blocker open 320 days and idle 293 days; please confirm whether the EGL config failure still reproduces on the current release.",
+  "SPEC-5687": "Blocker open 97 days and idle 97 days; please give a fix date for the jira write group request.",
+  "SPEC-5719": "Blocker open 63 days and idle 46 days; please confirm whether the bluetoothd crash still reproduces on the current release.",
+  "SPEC-5754": "Blocker open 31 days and idle 31 days; please give a fix date for Bluetooth HFP and PBAP support.",
+  "SPEC-5767": "Blocker open 14 days and idle 14 days; please give a target date for deleting the Confluence pages.",
+  "SPEC-5770": "Blocker open 13 days and idle 13 days; please give a target date for the CAN GW container integration update.",
+  "SPEC-5727": "Blocker open 52 days and idle 11 days; please confirm whether the documentation restructure really blocks a release.",
+  "SPEC-5375": "Critical open 649 days and idle 244 days; please close the rvgpu-proxy crash as stale or downgrade it.",
+  "SPEC-5753": "Critical open 32 days and idle 32 days; please give a fix date for the qemuarm64 override cleanup."
+ },
+ "tokens": 9630
+}
