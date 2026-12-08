@@ -1,0 +1,569 @@
+{
+ "as_of": "2026-12-08",
+ "window_days": 30,
+ "open_total": 185,
+ "new_in_window": 33,
+ "resolved_in_window": 27,
+ "net_in_window": 6,
+ "hygiene": {
+  "no_fix_version": 178,
+  "no_component": 113,
+  "no_assignee": 51,
+  "stale": 162
+ },
+ "releases": [
+  {
+   "name": "Vimba 22.0.0",
+   "release_date": null,
+   "rag": "Green",
+   "rag_basis": "undated: blockers/criticals/slips only",
+   "scope": 68,
+   "open": 2,
+   "done_pct": 97.1,
+   "open_blockers": 0,
+   "open_criticals": 0,
+   "days_to_release": null,
+   "slips_in": 0,
+   "open_keys": [
+    "SPEC-5672",
+    "SPEC-5673"
+   ]
+  },
+  {
+   "name": "Vimba 22.0.1",
+   "release_date": null,
+   "rag": "Green",
+   "rag_basis": "undated: blockers/criticals/slips only",
+   "scope": 6,
+   "open": 2,
+   "done_pct": 66.7,
+   "open_blockers": 0,
+   "open_criticals": 0,
+   "days_to_release": null,
+   "slips_in": 0,
+   "open_keys": [
+    "SPEC-5782",
+    "SPEC-5783"
+   ]
+  },
+  {
+   "name": "Walleye 23.0.0",
+   "release_date": null,
+   "rag": "Green",
+   "rag_basis": "undated: blockers/criticals/slips only",
+   "scope": 18,
+   "open": 1,
+   "done_pct": 94.4,
+   "open_blockers": 0,
+   "open_criticals": 0,
+   "days_to_release": null,
+   "slips_in": 0,
+   "open_keys": [
+    "SPEC-5782"
+   ]
+  },
+  {
+   "name": "master",
+   "release_date": null,
+   "rag": "Green",
+   "rag_basis": "undated: blockers/criticals/slips only",
+   "scope": 26,
+   "open": 5,
+   "done_pct": 80.8,
+   "open_blockers": 0,
+   "open_criticals": 0,
+   "days_to_release": null,
+   "slips_in": 0,
+   "open_keys": [
+    "SPEC-5585",
+    "SPEC-5586",
+    "SPEC-5672",
+    "SPEC-5673",
+    "SPEC-5688"
+   ]
+  },
+  {
+   "name": "Quillback 17.1.7",
+   "release_date": "2025-04-03",
+   "rag": "Released",
+   "rag_basis": "released",
+   "scope": 2,
+   "open": 0,
+   "done_pct": 100.0,
+   "open_blockers": 0,
+   "open_criticals": 0,
+   "days_to_release": -614,
+   "slips_in": 0,
+   "open_keys": []
+  }
+ ],
+ "versions_complete_not_released": 26,
+ "open_blockers_criticals": 19,
+ "blockers": [
+  {
+   "key": "SPEC-4693",
+   "summary": "Weston ini mix-ups in agl-image-flutter vs agl-demo-cluster-support",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 1408,
+   "idle_days": 1343,
+   "assigned": true
+  },
+  {
+   "key": "SPEC-4963",
+   "summary": "Renesas RCar GPU Crash",
+   "component": "Graphics, flutter",
+   "priority": "Blocker",
+   "age_days": 1126,
+   "idle_days": 427,
+   "assigned": true
+  },
+  {
+   "key": "SPEC-5487",
+   "summary": "CI: unmatched board: flutter-sdk-native fails to fetch https://github.com/flutter/goldens.git",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 440,
+   "idle_days": 426,
+   "assigned": true
+  },
+  {
+   "key": "SPEC-5468",
+   "summary": "source-han-sans fonts packages unbuildable in quillback",
+   "component": "Build and Tools",
+   "priority": "Blocker",
+   "age_days": 516,
+   "idle_days": 300,
+   "assigned": true
+  },
+  {
+   "key": "SPEC-5483",
+   "summary": "lava infra: PI5 needs to boot using dtb specified in test-description yaml",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 447,
+   "idle_days": 300,
+   "assigned": true
+  },
+  {
+   "key": "SPEC-5561",
+   "summary": "flutter-auto 3.38.3 (qemuriscv) - Failed to choose EGL config",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 327,
+   "idle_days": 300,
+   "assigned": true
+  },
+  {
+   "key": "SPEC-5687",
+   "summary": "Add user to jira write group",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 104,
+   "idle_days": 104,
+   "assigned": true
+  },
+  {
+   "key": "SPEC-5719",
+   "summary": "bluetoothd crashes with NULL dereference on MediaItem1.Play() when AVRCP browsing is inactive",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 70,
+   "idle_days": 53,
+   "assigned": true
+  },
+  {
+   "key": "SPEC-5734",
+   "summary": "Develop new similar UI functionality with the meta shell lua-shell",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 48,
+   "idle_days": 44,
+   "assigned": false
+  },
+  {
+   "key": "SPEC-5740",
+   "summary": "New repository request: apps/flutter-surround-view",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 42,
+   "idle_days": 42,
+   "assigned": false
+  },
+  {
+   "key": "SPEC-5754",
+   "summary": "Implement Bluetooth HFP calling and PBAP phonebook support",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 38,
+   "idle_days": 38,
+   "assigned": true
+  },
+  {
+   "key": "SPEC-5758",
+   "summary": "AGL LiDAR perception demo: upstreaming build fixes for Jetson/ROS2",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 35,
+   "idle_days": 35,
+   "assigned": false
+  },
+  {
+   "key": "SPEC-5767",
+   "summary": "Need to delete Confluence pages",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 21,
+   "idle_days": 21,
+   "assigned": true
+  },
+  {
+   "key": "SPEC-5770",
+   "summary": "Update CAN GW for container integration",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 20,
+   "idle_days": 20,
+   "assigned": true
+  },
+  {
+   "key": "SPEC-5727",
+   "summary": "Restructure AGL Documentation",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 59,
+   "idle_days": 18,
+   "assigned": true
+  },
+  {
+   "key": "SPEC-5774",
+   "summary": "Change a container mount source path to /dev/disk/by-label/ in config files",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 15,
+   "idle_days": 15,
+   "assigned": false
+  },
+  {
+   "key": "SPEC-5781",
+   "summary": "Document AGL Bluetooth services and Flutter home-screen integration",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 6,
+   "idle_days": 6,
+   "assigned": true
+  },
+  {
+   "key": "SPEC-5375",
+   "summary": "rvgpu-proxy crashes and it is unable to re-issue initial screen command on rpi4 on second try",
+   "component": "none",
+   "priority": "Critical",
+   "age_days": 656,
+   "idle_days": 251,
+   "assigned": true
+  },
+  {
+   "key": "SPEC-5753",
+   "summary": "meta-agl-bsp: Remove obsolete runqemu overrides in agl_qemuarm64.inc that conflict with oe-core qemuarm64.conf",
+   "component": "Build and Tools",
+   "priority": "Critical",
+   "age_days": 39,
+   "idle_days": 39,
+   "assigned": true
+  }
+ ],
+ "past_due": [],
+ "escalation_count": 18,
+ "escalations": [
+  {
+   "key": "SPEC-5734",
+   "summary": "Develop new similar UI functionality with the meta shell lua-shell",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 48,
+   "idle_days": 44,
+   "assigned": false,
+   "rule": "E1, E4",
+   "rule_text": "Blocker open > 7d and idle > 3d; Open Blocker/Critical with no assignee"
+  },
+  {
+   "key": "SPEC-5740",
+   "summary": "New repository request: apps/flutter-surround-view",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 42,
+   "idle_days": 42,
+   "assigned": false,
+   "rule": "E1, E4",
+   "rule_text": "Blocker open > 7d and idle > 3d; Open Blocker/Critical with no assignee"
+  },
+  {
+   "key": "SPEC-5758",
+   "summary": "AGL LiDAR perception demo: upstreaming build fixes for Jetson/ROS2",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 35,
+   "idle_days": 35,
+   "assigned": false,
+   "rule": "E1, E4",
+   "rule_text": "Blocker open > 7d and idle > 3d; Open Blocker/Critical with no assignee"
+  },
+  {
+   "key": "SPEC-5774",
+   "summary": "Change a container mount source path to /dev/disk/by-label/ in config files",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 15,
+   "idle_days": 15,
+   "assigned": false,
+   "rule": "E1, E4",
+   "rule_text": "Blocker open > 7d and idle > 3d; Open Blocker/Critical with no assignee"
+  },
+  {
+   "key": "SPEC-4693",
+   "summary": "Weston ini mix-ups in agl-image-flutter vs agl-demo-cluster-support",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 1408,
+   "idle_days": 1343,
+   "assigned": true,
+   "rule": "E1",
+   "rule_text": "Blocker open > 7d and idle > 3d"
+  },
+  {
+   "key": "SPEC-4963",
+   "summary": "Renesas RCar GPU Crash",
+   "component": "Graphics, flutter",
+   "priority": "Blocker",
+   "age_days": 1126,
+   "idle_days": 427,
+   "assigned": true,
+   "rule": "E1",
+   "rule_text": "Blocker open > 7d and idle > 3d"
+  },
+  {
+   "key": "SPEC-5487",
+   "summary": "CI: unmatched board: flutter-sdk-native fails to fetch https://github.com/flutter/goldens.git",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 440,
+   "idle_days": 426,
+   "assigned": true,
+   "rule": "E1",
+   "rule_text": "Blocker open > 7d and idle > 3d"
+  },
+  {
+   "key": "SPEC-5468",
+   "summary": "source-han-sans fonts packages unbuildable in quillback",
+   "component": "Build and Tools",
+   "priority": "Blocker",
+   "age_days": 516,
+   "idle_days": 300,
+   "assigned": true,
+   "rule": "E1",
+   "rule_text": "Blocker open > 7d and idle > 3d"
+  },
+  {
+   "key": "SPEC-5483",
+   "summary": "lava infra: PI5 needs to boot using dtb specified in test-description yaml",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 447,
+   "idle_days": 300,
+   "assigned": true,
+   "rule": "E1",
+   "rule_text": "Blocker open > 7d and idle > 3d"
+  },
+  {
+   "key": "SPEC-5561",
+   "summary": "flutter-auto 3.38.3 (qemuriscv) - Failed to choose EGL config",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 327,
+   "idle_days": 300,
+   "assigned": true,
+   "rule": "E1",
+   "rule_text": "Blocker open > 7d and idle > 3d"
+  },
+  {
+   "key": "SPEC-5687",
+   "summary": "Add user to jira write group",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 104,
+   "idle_days": 104,
+   "assigned": true,
+   "rule": "E1",
+   "rule_text": "Blocker open > 7d and idle > 3d"
+  },
+  {
+   "key": "SPEC-5719",
+   "summary": "bluetoothd crashes with NULL dereference on MediaItem1.Play() when AVRCP browsing is inactive",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 70,
+   "idle_days": 53,
+   "assigned": true,
+   "rule": "E1",
+   "rule_text": "Blocker open > 7d and idle > 3d"
+  },
+  {
+   "key": "SPEC-5754",
+   "summary": "Implement Bluetooth HFP calling and PBAP phonebook support",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 38,
+   "idle_days": 38,
+   "assigned": true,
+   "rule": "E1",
+   "rule_text": "Blocker open > 7d and idle > 3d"
+  },
+  {
+   "key": "SPEC-5767",
+   "summary": "Need to delete Confluence pages",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 21,
+   "idle_days": 21,
+   "assigned": true,
+   "rule": "E1",
+   "rule_text": "Blocker open > 7d and idle > 3d"
+  },
+  {
+   "key": "SPEC-5770",
+   "summary": "Update CAN GW for container integration",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 20,
+   "idle_days": 20,
+   "assigned": true,
+   "rule": "E1",
+   "rule_text": "Blocker open > 7d and idle > 3d"
+  },
+  {
+   "key": "SPEC-5727",
+   "summary": "Restructure AGL Documentation",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 59,
+   "idle_days": 18,
+   "assigned": true,
+   "rule": "E1",
+   "rule_text": "Blocker open > 7d and idle > 3d"
+  },
+  {
+   "key": "SPEC-5375",
+   "summary": "rvgpu-proxy crashes and it is unable to re-issue initial screen command on rpi4 on second try",
+   "component": "none",
+   "priority": "Critical",
+   "age_days": 656,
+   "idle_days": 251,
+   "assigned": true,
+   "rule": "E2",
+   "rule_text": "Critical open > 14d and idle > 7d"
+  },
+  {
+   "key": "SPEC-5753",
+   "summary": "meta-agl-bsp: Remove obsolete runqemu overrides in agl_qemuarm64.inc that conflict with oe-core qemuarm64.conf",
+   "component": "Build and Tools",
+   "priority": "Critical",
+   "age_days": 39,
+   "idle_days": 39,
+   "assigned": true,
+   "rule": "E2",
+   "rule_text": "Critical open > 14d and idle > 7d"
+  }
+ ],
+ "agenda_items": [
+  {
+   "key": "SPEC-4693",
+   "summary": "Weston ini mix-ups in agl-image-flutter vs agl-demo-cluster-support",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 1408,
+   "idle_days": 1343,
+   "assigned": true
+  },
+  {
+   "key": "SPEC-4963",
+   "summary": "Renesas RCar GPU Crash",
+   "component": "Graphics, flutter",
+   "priority": "Blocker",
+   "age_days": 1126,
+   "idle_days": 427,
+   "assigned": true
+  },
+  {
+   "key": "SPEC-5487",
+   "summary": "CI: unmatched board: flutter-sdk-native fails to fetch https://github.com/flutter/goldens.git",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 440,
+   "idle_days": 426,
+   "assigned": true
+  },
+  {
+   "key": "SPEC-5468",
+   "summary": "source-han-sans fonts packages unbuildable in quillback",
+   "component": "Build and Tools",
+   "priority": "Blocker",
+   "age_days": 516,
+   "idle_days": 300,
+   "assigned": true
+  },
+  {
+   "key": "SPEC-5483",
+   "summary": "lava infra: PI5 needs to boot using dtb specified in test-description yaml",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 447,
+   "idle_days": 300,
+   "assigned": true
+  },
+  {
+   "key": "SPEC-5561",
+   "summary": "flutter-auto 3.38.3 (qemuriscv) - Failed to choose EGL config",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 327,
+   "idle_days": 300,
+   "assigned": true
+  },
+  {
+   "key": "SPEC-5687",
+   "summary": "Add user to jira write group",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 104,
+   "idle_days": 104,
+   "assigned": true
+  },
+  {
+   "key": "SPEC-5719",
+   "summary": "bluetoothd crashes with NULL dereference on MediaItem1.Play() when AVRCP browsing is inactive",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 70,
+   "idle_days": 53,
+   "assigned": true
+  },
+  {
+   "key": "SPEC-5734",
+   "summary": "Develop new similar UI functionality with the meta shell lua-shell",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 48,
+   "idle_days": 44,
+   "assigned": false
+  },
+  {
+   "key": "SPEC-5740",
+   "summary": "New repository request: apps/flutter-surround-view",
+   "component": "none",
+   "priority": "Blocker",
+   "age_days": 42,
+   "idle_days": 42,
+   "assigned": false
+  }
+ ]
+}
